@@ -1,1 +1,10 @@
-Welcome to the puremvc-java-util-pipes wiki!
+## [PureMVC](http://puremvc.github.com/) [Java](https://github.com/PureMVC/puremvc-java-multicore-framework/wiki) Utility: Pipes
+This utility provides the capability for creating pipelines that pass messages between Cores in a PureMVC Java MultiCore-based application. Pipelines can contain filters, queues, splitting and merging tees, and more.
+
+* [Discussion](http://forums.puremvc.org/index.php?topic=742.0)
+
+## Status
+Production - [Version 2.0](https://github.com/PureMVC/puremvc-java-util-pipes/blob/master/version.txt)
+
+## Platforms / Technologies
+* [Java](http://en.wikipedia.org/wiki/Java_(programming_language\))
