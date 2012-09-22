@@ -6,7 +6,7 @@ This utility provides the capability for creating pipelines that pass messages b
 * [Overview Presentation - Intercore Communications](http://puremvc.tv/#P002/T220)
 
 ## Status
-Production - [Version 2.0](https://github.com/PureMVC/puremvc-java-util-pipes/blob/master/version.txt)
+Production - [Version 1.0.6](https://github.com/PureMVC/puremvc-java-util-pipes/blob/master/version.txt)
 
 ## Platforms / Technologies
 * [Java](http://en.wikipedia.org/wiki/Java_(programming_language\))
