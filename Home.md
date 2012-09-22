@@ -3,6 +3,7 @@ This utility provides the capability for creating pipelines that pass messages b
 
 * [Unit Tests](https://github.com/PureMVC/puremvc-java-util-pipes-unittests/wiki)
 * [Discussion](http://forums.puremvc.org/index.php?topic=742.0)
+* [Overview Presentation - Intercore Communications](http://puremvc.tv/#P002/T220)
 
 ## Status
 Production - [Version 2.0](https://github.com/PureMVC/puremvc-java-util-pipes/blob/master/version.txt)
